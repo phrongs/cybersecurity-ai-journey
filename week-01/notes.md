@@ -1,6 +1,6 @@
 # Week 1 - Python and Git
 
-## What I learnd
+## What I learned
 - Variables and different data types
 - Functions
 - User input (and output of course)
